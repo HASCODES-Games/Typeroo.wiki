@@ -5,3 +5,5 @@ Notable Features
 - Blind mode (can't see if you got a word right or wrong)
 - Accuracy counter
 - Words Per Minute (WPM) counter
+- Multiple menus
+- Test repetition options
